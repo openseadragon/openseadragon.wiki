@@ -22,3 +22,5 @@ Example:
   };
 })(OpenSeadragon);
 ```
+
+For reference, you can check out https://github.com/NISTDeepZoom/OpenSeadragonScalebar as an example plugin.
