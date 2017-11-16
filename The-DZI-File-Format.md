@@ -22,13 +22,13 @@ Metadata about the file is stored in an XML file using either the .dzi or .xml f
 
 ## Reference
 
-From @gasi:
+From [@gasi](https://github.com/gasi/):
 
 * http://www.gasi.ch/blog/inside-deep-zoom-1
 * http://www.gasi.ch/blog/inside-deep-zoom-2
 * http://www.gasi.ch/blog/inside-deep-zoom-3
 
-From @benvanik (Also see: http://benvanik.tumblr.com/tagged/zooming):
+From [@benvanik](https://github.com/benvanik/) (also see: http://benvanik.tumblr.com/tagged/zooming):
 
 * http://benvanik.tumblr.com/post/13883153608/high-res-zooming-images-are-easy
 * http://benvanik.tumblr.com/post/13931208153/deepzoomseadragon-and-image-pyramids
