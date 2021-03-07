@@ -12,7 +12,7 @@ Tips:
 
 Example:
 
-```
+```JavaScript
 (function($) {
   $.myPlugin = function(options) {
     options = options || {};
