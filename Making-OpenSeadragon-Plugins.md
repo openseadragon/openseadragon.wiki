@@ -23,4 +23,4 @@ Example:
 })(OpenSeadragon);
 ```
 
-For reference, you can check out https://github.com/NISTDeepZoom/OpenSeadragonScalebar as an example plugin, or any of the other plugins at http://openseadragon.github.io/#plugins. 
+For reference, you can check out https://github.com/usnistgov/OpenSeadragonScalebar as an example plugin, or any of the other plugins at http://openseadragon.github.io/#plugins. 
