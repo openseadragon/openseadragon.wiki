@@ -42,15 +42,15 @@ From [@gasi](https://github.com/gasi/):
 * http://www.gasi.ch/blog/inside-deep-zoom-2
 * http://www.gasi.ch/blog/inside-deep-zoom-3
 
-From [@benvanik](https://github.com/benvanik/) (also see: http://benvanik.tumblr.com/tagged/zooming):
+From [@benvanik](https://github.com/benvanik/) (also see: https://web.archive.org/web/20180330212627/http://benvanik.tumblr.com/tagged/zooming):
 
-* http://benvanik.tumblr.com/post/13883153608/high-res-zooming-images-are-easy
-* http://benvanik.tumblr.com/post/13931208153/deepzoomseadragon-and-image-pyramids
-* http://benvanik.tumblr.com/post/13941606764/tile-sizes
-* http://benvanik.tumblr.com/post/13978156533/tile-overlap
-* http://benvanik.tumblr.com/post/14027494017/temporal-blending-animation-is-an-art
-* http://benvanik.tumblr.com/post/14079110659/spatial-blending-keeping-it-smooth
-* http://benvanik.tumblr.com/post/14127398599/spatial-blending-softening-the-edges
-* http://benvanik.tumblr.com/post/14176690650/clipping-and-lod-in-2d
-* http://benvanik.tumblr.com/post/14222411302/drawing-an-image-pyramid
-* http://benvanik.tumblr.com/post/14225281899/simple-image-pyramid-demo-in-500-lines-of
+* https://web.archive.org/web/20180228054336/http://benvanik.tumblr.com/post/13883153608/high-res-zooming-images-are-easy
+* https://web.archive.org/web/20180228054341/http://benvanik.tumblr.com/post/13931208153/deepzoomseadragon-and-image-pyramids
+* https://web.archive.org/web/20180228053736/http://benvanik.tumblr.com/post/13941606764/tile-sizes
+* https://web.archive.org/web/20180228054623/http://benvanik.tumblr.com/post/13978156533/tile-overlap
+* https://web.archive.org/web/20180228055545/http://benvanik.tumblr.com/post/14027494017/temporal-blending-animation-is-an-art
+* https://web.archive.org/web/20180228053331/http://benvanik.tumblr.com/post/14079110659/spatial-blending-keeping-it-smooth
+* https://web.archive.org/web/20180228054346/http://benvanik.tumblr.com/post/14127398599/spatial-blending-softening-the-edges
+* https://web.archive.org/web/20180330195644/http://benvanik.tumblr.com/post/14176690650/clipping-and-lod-in-2d
+* https://web.archive.org/web/20180330195649/http://benvanik.tumblr.com/post/14222411302/drawing-an-image-pyramid
+* https://web.archive.org/web/20180228054311/http://benvanik.tumblr.com/post/14225281899/simple-image-pyramid-demo-in-500-lines-of
