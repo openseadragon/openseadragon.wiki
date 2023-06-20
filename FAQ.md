@@ -1,8 +1,8 @@
 # Frequently Asked Questions
-* [I created an OpenSeadragon viewer. Why don't I see anything?](./#size)
-* [Why do I see white borders between tiles?](./tile-borders)
-* [OpenSeadragon doesn't work well on mobile devices in portrait orientation](./mobile-portrait)
-* [OpenSeadragon isn't working right in my Vue application](./vue)
+* [I created an OpenSeadragon viewer. Why don't I see anything?](#size)
+* [Why do I see white borders between tiles?](tile-borders)
+* [OpenSeadragon doesn't work well on mobile devices in portrait orientation](mobile-portrait)
+* [OpenSeadragon isn't working right in my Vue application](vue)
 
 ## Questions and Answers
 
